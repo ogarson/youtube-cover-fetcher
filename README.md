@@ -16,5 +16,5 @@
 
 ### 1. 克隆/下载本项目
 ```bash
-git clone [https://github.com/你的用户名/youtube-cover-fetcher.git](https://github.com/你的用户名/youtube-cover-fetcher.git)
+git clone [https://github.com/ogarson/youtube-cover-fetcher.git](https://github.com/ogarson/youtube-cover-fetcher.git)
 cd youtube-cover-fetcher
