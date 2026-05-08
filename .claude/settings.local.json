@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from thumbnail_fetcher import extract_video_id, fetch_thumbnail, fetch_video_title; print\\('Import OK'\\); vid = extract_video_id\\('https://www.youtube.com/watch?v=dQw4w9WgXcQ'\\); print\\(f'Video ID: {vid}'\\); result = fetch_thumbnail\\(vid\\); print\\(f'Quality: {result.quality}, Resolution: {result.resolution}, Size: {len\\(result.image_data\\)} bytes'\\); title = fetch_video_title\\(vid\\); print\\(f'Title: {title}'\\)\")"
+    ]
+  }
+}
